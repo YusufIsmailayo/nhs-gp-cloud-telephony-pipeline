@@ -16,3 +16,21 @@ data/gold/*
 
 # evidence/ is deliberately NOT ignored: the dated publication-page snapshots are
 # committed with each Bronze load, because the coverage caveat moves month to month
+
+# --- Never commit: secrets, working notes, drafts, private folders ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.json
+.streamlit/secrets.toml
+HANDOFF*.md
+*handoff*
+social/
+Claude outputs/
+writing/
+drafts/
+article/
+_local/
+outreach/
